@@ -1,0 +1,5 @@
+# Only allow image files to be served from uploads; never run scripts here.
+<FilesMatch "\.(php|phtml|php\d|phar|cgi|pl|asp|aspx|shtml|sh)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

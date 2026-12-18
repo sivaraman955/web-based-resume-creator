@@ -4,6 +4,10 @@ A web application to build a professional resume page by page, preview it live, 
 
 Built with **HTML, CSS, JavaScript, PHP, MySQL and XAMPP**.
 
+## 🚀 Live Demo
+
+**Try it live:** https://web-based-resume-creator.vercel.app/
+
 ## Features
 
 - Multi-page flow: Home → Personal Details & Photo → Summary & Skills → Education → Projects & Experience → Certifications & Languages → Choose Template → Preview & Download
